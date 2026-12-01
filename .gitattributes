@@ -1,0 +1,23 @@
+# Bantu GitHub Linguist mengenali semua bahasa dalam repo monorepo ini.
+*.cs  linguist-language=csharp linguist-detectable
+*.kt  linguist-language=kotlin linguist-detectable
+*.kts linguist-language=kotlin linguist-detectable
+
+# Bahasa yang sudah terdeteksi, ditulis eksplisit biar konsisten.
+*.php  linguist-language=php
+*.js   linguist-language=javascript
+*.css  linguist-language=css
+*.html linguist-language=html
+
+# Aset/dokumen hasil desain tidak dihitung sebagai source code.
+MK-2/assets/**              linguist-generated=true
+MK-2/docs/**                linguist-documentation=true
+MK-3/assets/**              linguist-generated=true
+MK-4/app/src/main/assets/** linguist-generated=true
+
+# File wrapper & lock bawaan tidak dihitung.
+gradlew      linguist-vendored=true
+gradlew.bat  linguist-vendored=true
+gradle/**    linguist-vendored=true
+*.lock       linguist-generated=true
+database/*.db linguist-generated=true
