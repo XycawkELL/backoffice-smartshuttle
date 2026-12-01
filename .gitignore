@@ -1,0 +1,47 @@
+# Dependencies dan environment (ketentuan MK3)
+vendor/
+node_modules/
+.env
+.env.*
+
+# Metadata Git dari modul lama (tidak boleh jadi nested repo)
+.git/
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Hasil build semua stack
+bin/
+obj/
+build/
+out/
+dist/
+.gradle/
+.kotlin/
+
+# Konfigurasi lokal Android (berisi path SDK mesin)
+local.properties
+
+# Konfigurasi rahasia MK3 (tidak pernah di-commit)
+api/midtrans-config.local.php
+api/smtp-config.local.php
+*-config.local.php
+
+# Executable & artefak hasil build
+*.exe
+*.dll
+*.pdb
+*.msi
+*.appx
+*.scr
+*.com
+
+# Dokumen pengumpulan & tiket hasil cetak
+Laporan.pdf
+Readme.txt
+Link_GitHub.txt
+Tiket_*.pdf
