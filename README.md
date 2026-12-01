@@ -70,6 +70,7 @@ git clone https://github.com/XycawkELL/backoffice-smartshuttle.git
 cd backoffice-smartshuttle
 ```
 
+
 ### 2. MK-2 — Visual Studio Community
 
 **Persyaratan:** .NET 8 SDK dan Visual Studio Community 2022.
@@ -113,13 +114,6 @@ http://localhost/backoffice-smartshuttle/MK-3/admin.html
 
 > Catatan: panduan lama `MK-3\PANDUAN-XAMPP.md` memakai URL `http://localhost/bus/` karena project dulu di-*junction* ke `htdocs\bus`. Pada repo gabungan, sesuaikan path sesuai nama folder di `htdocs`.
 
-**Konfigurasi sensitif (tidak di-commit):**
-
-- `vendor/` dan `.env` — dikecualikan sesuai ketentuan MK3.
-- `api\midtrans-config.local.php` — isi Server Key Sandbox Midtrans.
-- `api\smtp-config.local.php` — isi App Password Gmail. Contoh kosong ada di `api\smtp-config.local.example.php`.
-
-Gunakan variabel lingkungan untuk `MIDTRANS_SERVER_KEY`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_APP_PASSWORD`, `SMTP_FROM`, dan `SMTP_FROM_NAME`, lalu restart Apache.
 
 ### 4. MK-4 — Android Studio
 
