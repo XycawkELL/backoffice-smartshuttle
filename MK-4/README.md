@@ -3,6 +3,7 @@
 Modul aplikasi Android **SmartShuttle Bus** dalam repo gabungan `backoffice-SmartShuttle`.
 
 - IDE: **Android Studio**
+- Bahasa: **Kotlin**
 - Sistem build: **Gradle** (`gradlew` sudah disertakan)
 - `applicationId`: `com.smartshuttle.bus`
 - `rootProject.name`: `SmartShuttleBus`

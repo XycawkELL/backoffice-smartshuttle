@@ -32,7 +32,7 @@ SmartShuttle adalah sistem operasional transportasi berbasis bus yang dibangun d
 |---|---|---|---|---|
 | **MK-2** | SmartShuttle (CLI) | Visual Studio Community 2022 | C# / .NET 8, SQLite, QuestPDF | Kelola armada, rute, halte, jadwal, pemesanan tiket, dan cetak tiket PDF |
 | **MK-3** | Backoffice SmartShuttle (Web) | Visual Studio Code | PHP Native, MySQL, HTML, CSS, JavaScript | Dashboard admin, login/registrasi, kelola akun & jadwal, pemesanan, laporan, pembayaran Midtrans sandbox, reset kata sandi |
-| **MK-4** | SmartShuttle Bus (Android) | Android Studio | Android native, Gradle | Aplikasi mobile SmartShuttle Bus |
+| **MK-4** | SmartShuttle Bus (Android) | Android Studio | Kotlin, Android SDK, Gradle | Aplikasi mobile SmartShuttle Bus |
 
 ---
 
