@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loginScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- HERO / LEFT PANEL -->
+        <LinearLayout
+            android:id="@+id/loginVisual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_login_hero"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:background="@drawable/bg_brand_mark"
+                        android:gravity="center">
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/ic_bus_brand"
+                            android:contentDescription="@null" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="11dp"
+                        android:fontFamily="@font/inter"
+                        android:text="Smart"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter"
+                        android:text="Shuttle"
+                        android:textColor="#A9CDFF"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/visualTag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_light"
+                    android:fontFamily="@font/inter"
+                    android:paddingStart="12dp"
+                    android:paddingTop="7dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="7dp"
+                    android:text="BUS ANTARKOTA"
+                    android:textColor="#D7E8FF"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/bg_pill_light"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingTop="7dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="7dp">
+                <View
+                    android:layout_width="7dp"
+                    android:layout_height="7dp"
+                    android:background="@drawable/bg_dot_green" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="9dp"
+                    android:fontFamily="@font/inter"
+                    android:letterSpacing="0.05"
+                    android:text="MODERN BUS TRAVEL EXPERIENCE"
+                    android:textColor="#CFE3FF"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/heroTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/inter"
+                android:lineSpacingMultiplier="1.05"
+                android:text="Perjalanan Impian\nDimulai di Sini"
+                android:textColor="@color/white"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/heroDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="@font/inter"
+                android:lineSpacingMultiplier="1.55"
+                android:text="Pesan tiket bus dengan mudah, lacak perjalanan, dan nikmati perjalanan yang lebih nyaman bersama SmartShuttle."
+                android:textColor="#CCE5F0FF"
+                android:textSize="14sp" />
+
+            <!-- Benefits row -->
+            <LinearLayout
+                android:id="@+id/benefitsRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_benefit_card"
+                    android:orientation="horizontal"
+                    android:padding="13dp">
+                    <LinearLayout android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/bg_benefit_icon" android:gravity="center">
+                        <ImageView android:layout_width="17dp" android:layout_height="17dp" android:src="@drawable/ic_ticket" android:contentDescription="@null"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="11dp" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Pemesanan Mudah" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Alur terarah dalam satu halaman." android:textColor="#BFD7F1FF" android:textSize="11sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_benefit_card"
+                    android:orientation="horizontal"
+                    android:padding="13dp">
+                    <LinearLayout android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/bg_benefit_icon" android:gravity="center">
+                        <ImageView android:layout_width="17dp" android:layout_height="17dp" android:src="@drawable/ic_clock" android:contentDescription="@null"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="11dp" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Informasi Perjalanan" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Jadwal, rute, dan terminal jelas." android:textColor="#BFD7F1FF" android:textSize="11sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_benefit_card"
+                    android:orientation="horizontal"
+                    android:padding="13dp">
+                    <LinearLayout android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/bg_benefit_icon" android:gravity="center">
+                        <ImageView android:layout_width="17dp" android:layout_height="17dp" android:src="@drawable/ic_nav" android:contentDescription="@null"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="11dp" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Perkiraan Kedatangan" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Pantau posisi dan estimasi tiba." android:textColor="#BFD7F1FF" android:textSize="11sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="24dp">
+                <ImageView
+                    android:id="@+id/heroImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/bg_hero_image"
+                    android:clipToOutline="true"
+                    android:contentDescription="Ilustrasi bus SmartShuttle" />
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/bg_scene_caption"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingTop="7dp"
+                    android:paddingEnd="10dp"
+                    android:paddingBottom="7dp">
+                    <View android:layout_width="7dp" android:layout_height="7dp" android:background="@drawable/bg_dot_green"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:fontFamily="@font/inter" android:text="Jadwal &amp; rute resmi siap dipesan" android:textColor="#DCEBFF" android:textSize="10sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- RIGHT / FORM PANEL -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_login_right"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingBottom="14dp">
+                <ImageView android:layout_width="17dp" android:layout_height="17dp" android:src="@drawable/ic_arrow_back" android:contentDescription="@null"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:fontFamily="@font/inter" android:text="Kembali ke beranda" android:textColor="@color/muted_dark" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_login_card"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <LinearLayout android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_brand_mark_blue" android:gravity="center">
+                        <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_bus_brand_blue" android:contentDescription="@null"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="9dp" android:fontFamily="@font/inter" android:text="SmartShuttle" android:textColor="@color/navy" android:textSize="15sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <TextView android:id="@+id/loginTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:fontFamily="@font/inter" android:text="Selamat Datang Kembali" android:textColor="@color/navy" android:textSize="28sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/loginDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:fontFamily="@font/inter" android:lineSpacingMultiplier="1.5" android:text="Masuk ke akun Anda untuk melanjutkan perjalanan bersama SmartShuttle." android:textColor="@color/muted" android:textSize="14sp"/>
+
+                <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_error" android:fontFamily="@font/inter" android:padding="12dp" android:textColor="@color/error" android:textSize="13sp" android:visibility="gone"/>
+
+                <!-- LOGIN FORM -->
+                <LinearLayout android:id="@+id/loginFormPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:fontFamily="@font/inter" android:text="Email" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="15dp" android:paddingEnd="15dp">
+                        <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_mail" android:contentDescription="@null"/>
+                        <EditText android:id="@+id/etEmail" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="12dp" android:layout_weight="1" android:background="@null" android:fontFamily="@font/inter" android:hint="Masukkan email terdaftar" android:inputType="textEmailAddress" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvEmailError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:fontFamily="@font/inter" android:textColor="@color/error" android:textSize="12sp" android:visibility="gone"/>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:text="Password" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="15dp" android:paddingEnd="6dp">
+                        <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_lock" android:contentDescription="@null"/>
+                        <EditText android:id="@+id/etPassword" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="12dp" android:layout_weight="1" android:background="@null" android:fontFamily="@font/inter" android:hint="Masukkan password" android:inputType="textPassword" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                        <ImageButton android:id="@+id/btnTogglePassword" android:layout_width="42dp" android:layout_height="42dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Tampilkan password" android:src="@drawable/ic_eye" app:tint="@color/muted"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvPasswordError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:fontFamily="@font/inter" android:textColor="@color/error" android:textSize="12sp" android:visibility="gone"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center_vertical" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbRemember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/primary" android:fontFamily="@font/inter" android:minHeight="0dp" android:minWidth="0dp" android:text="Ingat saya" android:textColor="@color/muted_dark" android:textSize="13sp"/>
+                        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="12dp" android:fontFamily="@font/inter" android:text="Email saja" android:textColor="#8997A9" android:textSize="11sp"/>
+                        <TextView android:id="@+id/tvForgot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Lupa sandi?" android:textColor="@color/primary" android:textSize="13sp" android:textStyle="bold"/>
+                    </LinearLayout>
+
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="20dp">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="match_parent" android:fontFamily="@font/inter" android:insetTop="0dp" android:insetBottom="0dp" android:text="Masuk" android:textAllCaps="false" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="13dp"/>
+                        <ProgressBar android:id="@+id/loginProgress" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center_vertical|start" android:layout_marginStart="24dp" android:indeterminateTint="@color/white" android:visibility="gone"/>
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- RESET PANEL -->
+                <LinearLayout android:id="@+id/resetPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:fontFamily="@font/inter" android:text="Email Gmail terdaftar" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="15dp" android:paddingEnd="15dp">
+                        <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_mail" android:contentDescription="@null"/>
+                        <EditText android:id="@+id/etResetEmail" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="12dp" android:layout_weight="1" android:background="@null" android:fontFamily="@font/inter" android:hint="nama@gmail.com" android:inputType="textEmailAddress" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnResetRequest" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:insetTop="0dp" android:insetBottom="0dp" android:text="Kirim Kode Reset" android:textAllCaps="false" android:textColor="@color/white" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="13dp"/>
+
+                    <LinearLayout android:id="@+id/resetCompletePanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:text="Kode verifikasi 6 digit" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                        <EditText android:id="@+id/etResetCode" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:fontFamily="@font/inter" android:hint="Masukkan kode dari email" android:inputType="number" android:maxLength="6" android:paddingStart="15dp" android:paddingEnd="15dp" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:fontFamily="@font/inter" android:text="Kata sandi baru" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                        <EditText android:id="@+id/etResetPassword" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:fontFamily="@font/inter" android:hint="Minimal 8 karakter" android:inputType="textPassword" android:paddingStart="15dp" android:paddingEnd="15dp" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:fontFamily="@font/inter" android:text="Ulangi kata sandi baru" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold"/>
+                        <EditText android:id="@+id/etResetConfirm" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="7dp" android:background="@drawable/bg_input_selector" android:fontFamily="@font/inter" android:hint="Masukkan ulang kata sandi" android:inputType="textPassword" android:paddingStart="15dp" android:paddingEnd="15dp" android:textColor="@color/navy" android:textColorHint="#8B99AC" android:textSize="14sp"/>
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnResetComplete" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:insetTop="0dp" android:insetBottom="0dp" android:text="Simpan Kata Sandi Baru" android:textAllCaps="false" android:textColor="@color/white" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="13dp"/>
+                    </LinearLayout>
+
+                    <TextView android:id="@+id/tvResetBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="18dp" android:fontFamily="@font/inter" android:text="Kembali ke masuk" android:textColor="@color/primary" android:textSize="13sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/dividerRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:layout_marginBottom="17dp" android:gravity="center_vertical">
+                    <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/border"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_marginEnd="12dp" android:fontFamily="@font/inter" android:text="atau" android:textColor="#8B99AC" android:textSize="12sp"/>
+                    <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/border"/>
+                </LinearLayout>
+
+                <TextView android:id="@+id/tvRegister" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:fontFamily="@font/inter" android:text="Belum punya akun? Daftar sekarang" android:textColor="@color/muted" android:textSize="13sp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="21dp" android:background="@drawable/bg_security_info" android:gravity="center_vertical" android:padding="12dp">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_shield_check" android:contentDescription="@null"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="9dp" android:layout_weight="1" android:fontFamily="@font/inter" android:lineSpacingMultiplier="1.4" android:text="Data Anda aman. Password dienkripsi dengan bcrypt sebelum disimpan di database." android:textColor="#5D6F86" android:textSize="11sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:text="Layanan resmi pemesanan tiket bus antarkota SmartShuttle." android:textColor="#7A8CA3" android:textSize="11sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+
+

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LACAK BUS" android:textColor="@color/primary" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08" android:fontFamily="@font/inter"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Lacak Perjalanan Bus" android:textColor="@color/navy" android:textSize="30sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Masukkan kode booking untuk melihat status perjalanan. Data diambil dari database/API SmartShuttle yang sama." android:textColor="@color/muted" android:lineSpacingMultiplier="1.5" android:fontFamily="@font/inter"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <EditText android:id="@+id/etCode" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/bg_input_selector" android:hint="Contoh: SS-260101-ABCD" android:paddingStart="14dp" android:paddingEnd="14dp" android:inputType="textCapCharacters" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnTrack" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="Lacak" android:textAllCaps="false" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="12dp" android:fontFamily="@font/inter"/>
+                <View android:layout_width="10dp" android:layout_height="0dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnLoadMine" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="Muat Booking Saya" android:textAllCaps="false" app:cornerRadius="12dp" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+            <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:visibility="gone"/>
+            <TextView android:id="@+id/tvMsg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/muted_dark" android:visibility="gone" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/tvCode" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/primary_dark" android:textStyle="bold" android:textSize="18sp" android:fontFamily="@font/inter"/>
+                <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_badge_soft" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:textColor="@color/primary_dark" android:textStyle="bold" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvRoute" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/navy" android:textSize="20sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/muted_dark" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvBus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/muted" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvSeats" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/navy" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvPayment" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted_dark" android:fontFamily="@font/inter"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Peta Perjalanan" android:textColor="@color/navy" android:textStyle="bold" android:textSize="14sp" android:fontFamily="@font/inter"/>
+            <com.smartshuttle.bus.ui.track.RouteMapView android:id="@+id/routeMap" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="8dp"/>
+            <TextView android:id="@+id/tvMapStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/muted_dark" android:textSize="12sp" android:fontFamily="@font/inter"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnPlay" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1.4" android:fontFamily="@font/inter" android:text="Pratinjau Rute" android:textAllCaps="false" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="10dp"/>
+                <View android:layout_width="8dp" android:layout_height="0dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnReset" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:fontFamily="@font/inter" android:text="Reset" android:textAllCaps="false" app:cornerRadius="10dp"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Kecepatan simulasi" android:textColor="@color/muted_dark" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipSpeed" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" app:singleSelection="true" app:selectionRequired="true">
+                <com.google.android.material.chip.Chip android:id="@+id/chip1x" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="1x" android:fontFamily="@font/inter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip2x" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2x" android:fontFamily="@font/inter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip4x" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4x" android:fontFamily="@font/inter"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <ProgressBar android:id="@+id/progressTrip" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="10dp" android:max="100" android:progress="0" android:progressDrawable="@android:drawable/progress_horizontal" android:progressTint="@color/primary"/>
+            <TextView android:id="@+id/tvProgress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/muted_dark" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvEta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/navy" android:textStyle="bold" android:textSize="13sp" android:fontFamily="@font/inter"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Urutan Perjalanan" android:textColor="@color/navy" android:textStyle="bold" android:textSize="14sp" android:fontFamily="@font/inter"/>
+            <LinearLayout android:id="@+id/stopsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="vertical"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+

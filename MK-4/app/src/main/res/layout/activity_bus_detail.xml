@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:elevation="2dp" android:gravity="center_vertical" android:padding="16dp">
+            <ImageButton android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_arrow_back" android:contentDescription="Kembali"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Detail Bus &amp; Pilih Kursi" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/tvOperator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/primary" android:textStyle="bold" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvBus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="22sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvRoute" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/muted_dark" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="13sp" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/tvDep" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/navy" android:textSize="24sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+                <TextView android:id="@+id/tvDur" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted" android:fontFamily="@font/inter"/>
+                <TextView android:id="@+id/tvArr" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="end" android:textColor="@color/navy" android:textSize="24sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvFacilities" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/muted_dark" android:textSize="13sp" android:lineSpacingMultiplier="1.4" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/tvRemaining" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/primary_dark" android:textSize="13sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+                <TextView android:id="@+id/tvPlateDriver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pilih Kursi Anda" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvSeatHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/muted" android:textSize="13sp" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&#9679; Tersedia  " android:textColor="@color/primary" android:textSize="12sp" android:fontFamily="@font/inter"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&#9679; Dipilih  " android:textColor="@color/primary_dark" android:textSize="12sp" android:fontFamily="@font/inter"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&#9679; Terisi" android:textColor="@color/muted" android:textSize="12sp" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:scrollbars="none">
+                <GridLayout android:id="@+id/gridSeats" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:columnCount="5"/>
+            </HorizontalScrollView>
+            <TextView android:id="@+id/tvSelectedSeats" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/navy" android:textStyle="bold" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rencana Perjalanan" android:textColor="@color/navy" android:textStyle="bold" android:textSize="16sp" android:fontFamily="@font/inter"/>
+            <LinearLayout android:id="@+id/itineraryContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fasilitas &amp; Layanan" android:textColor="@color/navy" android:textStyle="bold" android:textSize="16sp" android:fontFamily="@font/inter"/>
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipAmenities" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+            <LinearLayout android:id="@+id/serviceInfoContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ringkasan" android:textColor="@color/navy" android:textStyle="bold" android:textSize="16sp" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Harga tiket" android:textColor="@color/muted" android:fontFamily="@font/inter"/><TextView android:id="@+id/tvSubtotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:fontFamily="@font/inter"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Biaya layanan" android:textColor="@color/muted" android:fontFamily="@font/inter"/><TextView android:id="@+id/tvFee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:fontFamily="@font/inter"/></LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp" android:background="@color/border"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Total" android:textStyle="bold" android:textColor="@color/navy" android:fontFamily="@font/inter"/><TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/primary_dark" android:textSize="18sp" android:fontFamily="@font/inter"/></LinearLayout>
+            <TextView android:id="@+id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone"/><TextView android:id="@+id/tvPriceNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnContinue" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="16dp" android:text="Lanjutkan ke Pemesanan" android:textAllCaps="false" android:textStyle="bold" android:fontFamily="@font/inter" app:backgroundTint="@color/primary" app:cornerRadius="14dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+

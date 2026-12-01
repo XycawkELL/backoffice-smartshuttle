@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:background="@drawable/bg_login_card" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_icon_soft" android:gravity="center"><ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_bus_brand_blue" android:contentDescription="@null"/></LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+            <TextView android:id="@+id/tvOperator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textStyle="bold" android:textSize="15sp" android:fontFamily="@font/inter"/>
+            <TextView android:id="@+id/tvBus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="12sp" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvClass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_badge_soft" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:textColor="@color/primary_dark" android:textSize="11sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tvDep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="20sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Berangkat" android:textColor="@color/muted" android:textSize="11sp" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/tvDur" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted_dark" android:textSize="11sp" android:fontFamily="@font/inter"/>
+            <View android:layout_width="56dp" android:layout_height="1dp" android:layout_marginTop="4dp" android:background="@color/border_strong"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="end" android:orientation="vertical">
+            <TextView android:id="@+id/tvArr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="20sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tiba" android:textColor="@color/muted" android:textSize="11sp" android:fontFamily="@font/inter"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/tvSeats" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/muted" android:textSize="12sp" android:fontFamily="@font/inter"/>
+        <TextView android:id="@+id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/primary_dark" android:textSize="18sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+    </LinearLayout>
+</LinearLayout>
+
+

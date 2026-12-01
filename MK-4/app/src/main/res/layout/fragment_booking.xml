@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PESAN TIKET" android:textColor="@color/primary" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08" android:fontFamily="@font/inter"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Cari &amp; pesan tiket bus" android:textColor="@color/navy" android:textSize="30sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Pilih rute, tanggal, dan jumlah penumpang untuk melihat jadwal bus yang tersedia." android:textColor="@color/muted" android:textSize="14sp" android:lineSpacingMultiplier="1.5" android:fontFamily="@font/inter"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/bg_login_card" android:elevation="2dp" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kota asal" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_map_pin" android:contentDescription="@null"/>
+                <Spinner android:id="@+id/spOrigin" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="10dp" android:background="@null"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/btnSwap" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="center_horizontal" android:layout_marginTop="10dp" android:background="@drawable/bg_swap_btn" android:src="@drawable/ic_swap" app:tint="@color/primary" android:contentDescription="Tukar"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kota tujuan" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_map_pin" android:contentDescription="@null"/>
+                <Spinner android:id="@+id/spDestination" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="10dp" android:background="@null"/>
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Tanggal keberangkatan" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_calendar" android:contentDescription="@null"/>
+                <EditText android:id="@+id/etDate" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="10dp" android:background="@null" android:focusable="false" android:clickable="true" android:hint="Pilih tanggal" android:textColor="@color/navy" android:textSize="14sp" android:fontFamily="@font/inter"/>
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Penumpang" android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold" android:fontFamily="@font/inter"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_selector" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_users" android:contentDescription="@null"/>
+                <Spinner android:id="@+id/spPassengers" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="10dp" android:background="@null" android:entries="@array/passenger_counts"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_error" android:padding="12dp" android:textColor="@color/error" android:textSize="13sp" android:visibility="gone" android:fontFamily="@font/inter"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSearch" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="20dp" android:fontFamily="@font/inter" android:gravity="center" android:insetTop="0dp" android:insetBottom="0dp" android:text="Cari Bus" android:textAlignment="center" android:textAllCaps="false" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" app:backgroundTint="@color/primary" app:cornerRadius="14dp" app:icon="@drawable/ic_search" app:iconGravity="textStart" app:iconPadding="8dp" app:iconTint="@color/white"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartShuttle Bus</string>
+    <string name="base_url">https://smartshuttle.infinityfreeapp.com/</string>
+    <string name="splash_brand">SmartShuttle</string>
+    <string name="splash_logo">Logo SmartShuttle</string>
+</resources>

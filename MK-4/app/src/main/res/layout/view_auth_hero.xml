@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_login_hero"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="0dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_brand_mark" android:gravity="center">
+                <ImageView android:layout_width="23dp" android:layout_height="23dp" android:src="@drawable/ic_bus_brand" android:contentDescription="@null"/>
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="11dp" android:fontFamily="@font/inter" android:text="Smart" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter" android:text="Shuttle" android:textColor="#A9CDFF" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <TextView android:id="@+id/heroTag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_pill_light" android:fontFamily="@font/inter" android:paddingStart="12dp" android:paddingTop="7dp" android:paddingEnd="12dp" android:paddingBottom="7dp" android:text="BUS ANTARKOTA" android:textColor="#D7E8FF" android:textSize="10sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:background="@drawable/bg_pill_light" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingTop="7dp" android:paddingEnd="12dp" android:paddingBottom="7dp">
+        <View android:layout_width="7dp" android:layout_height="7dp" android:background="@drawable/bg_dot_green"/>
+        <TextView android:id="@+id/heroEyebrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="9dp" android:fontFamily="@font/inter" android:letterSpacing="0.05" android:text="MODERN BUS TRAVEL EXPERIENCE" android:textColor="#CFE3FF" android:textSize="10sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/heroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:fontFamily="@font/inter" android:lineSpacingMultiplier="1.05" android:text="Perjalanan Impian\nDimulai di Sini" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/heroDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:fontFamily="@font/inter" android:lineSpacingMultiplier="1.55" android:text="Pesan tiket bus dengan mudah, lacak perjalanan, dan nikmati perjalanan yang lebih nyaman bersama SmartShuttle." android:textColor="#CCE5F0FF" android:textSize="14sp"/>
+
+    <LinearLayout android:id="@+id/benefitsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical"/>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="180dp" android:layout_marginTop="20dp" android:layout_marginBottom="24dp">
+        <ImageView android:id="@+id/heroImage" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:background="@drawable/bg_hero_image" android:clipToOutline="true" android:contentDescription="Ilustrasi bus SmartShuttle"/>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end" android:layout_margin="10dp" android:background="@drawable/bg_scene_caption" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingTop="7dp" android:paddingEnd="10dp" android:paddingBottom="7dp">
+            <View android:layout_width="7dp" android:layout_height="7dp" android:background="@drawable/bg_dot_green"/>
+            <TextView android:id="@+id/heroCaption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:fontFamily="@font/inter" android:text="Jadwal &amp; rute resmi siap dipesan" android:textColor="#DCEBFF" android:textSize="10sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
+
