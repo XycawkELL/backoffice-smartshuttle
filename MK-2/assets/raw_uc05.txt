@@ -1,0 +1,41 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: === REKAP OMZET ===
+[30/11/2026 21:55] TKT-20261130215511-956599 | Bandung->Yogyakarta | Sari (2 kursi) | Rp 190.000
+--------------------------------------------------
+TOTAL OMZET : Rp 190.000
+TOTAL KURSI : 2
+
+Tekan Enter untuk melanjutkan...
+==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.

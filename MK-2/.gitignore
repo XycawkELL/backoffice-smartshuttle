@@ -1,0 +1,34 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Tidak pernah menyimpan biner/executable di repository.
+# Tujuannya agar antivirus tidak mendeteksi "program tidak dikenal"
+# dari file hasil build yang tidak ditandatangani.
+*.exe
+*.dll
+*.pdb
+*.msi
+*.appx
+*.bat
+*.cmd
+*.scr
+*.com
+tools/
+
+# File hasil saat aplikasi berjalan
+# database/smarttransport.db sengaja disimpan di repository agar bisa dibuka
+# dengan DB Browser for SQLite saat presentasi.
+database/*.db-*
+database/*-journal
+database/*-wal
+database/*-shm
+Tiket_*.pdf
+
+# Dokumen pengumpulan: disimpan lokal, TIDAK di-push ke GitHub.
+Laporan.pdf
+Readme.txt
+Link_GitHub.txt

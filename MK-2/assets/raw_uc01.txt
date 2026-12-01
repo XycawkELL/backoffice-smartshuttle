@@ -1,0 +1,89 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: === KELOLA BUS / ARMADA ===
+1. Lihat Daftar Bus
+2. Tambah Bus
+3. Ubah Bus
+4. Hapus Bus
+5. Kembali
+Pilih [1-5]: === TAMBAH BUS ===
+Nama Bus        : No Plat         : Kapasitas Kursi : 
+Bus berhasil ditambahkan.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA BUS / ARMADA ===
+1. Lihat Daftar Bus
+2. Tambah Bus
+3. Ubah Bus
+4. Hapus Bus
+5. Kembali
+Pilih [1-5]: === UBAH BUS ===
+ID Bus yang diubah: Nama Bus [Bus D]: No Plat [B 4321 XYZ]: Kapasitas Kursi [32]: 
+Bus berhasil diperbarui.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA BUS / ARMADA ===
+1. Lihat Daftar Bus
+2. Tambah Bus
+3. Ubah Bus
+4. Hapus Bus
+5. Kembali
+Pilih [1-5]: ------------------------------------------------------------------
+| ID  | Nama Bus           | No Plat        |    Kursi |
+------------------------------------------------------------------
+| 1   | Bus A              | B 1234 ABC     |       40 |
+| 2   | Bus B              | B 5678 DEF     |       35 |
+| 3   | Bus C              | B 9012 GHI     |       30 |
+| 4   | Bus D Update       | B 4321 XYZ     |       34 |
+------------------------------------------------------------------
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA BUS / ARMADA ===
+1. Lihat Daftar Bus
+2. Tambah Bus
+3. Ubah Bus
+4. Hapus Bus
+5. Kembali
+Pilih [1-5]: === HAPUS BUS ===
+ID Bus yang dihapus: 
+Bus berhasil dihapus.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA BUS / ARMADA ===
+1. Lihat Daftar Bus
+2. Tambah Bus
+3. Ubah Bus
+4. Hapus Bus
+5. Kembali
+Pilih [1-5]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.

@@ -1,0 +1,72 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: === KELOLA HALTE ===
+1. Lihat Daftar Halte
+2. Tambah Halte
+3. Ubah Halte
+4. Hapus Halte
+5. Kembali
+Pilih [1-5]: === TAMBAH HALTE ===
+Daftar Rute:
+  1. Jakarta - Bandung
+  2. Bandung - Yogyakarta
+  3. Jakarta - Semarang
+  4. Malang - Surabaya
+ID Rute    : Nama Halte : Lokasi     : 
+Halte berhasil ditambahkan.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA HALTE ===
+1. Lihat Daftar Halte
+2. Tambah Halte
+3. Ubah Halte
+4. Hapus Halte
+5. Kembali
+Pilih [1-5]: ------------------------------------------------------------------------------
+| ID  | Nama Halte                       | Lokasi             | Rute                 |
+------------------------------------------------------------------------------
+| 1   | Terminal Kampung Rambutan        | Jakarta Timur      | Jakarta-Bandung      |
+| 2   | Terminal Leuwi Panjang           | Bandung            | Jakarta-Bandung      |
+| 3   | Terminal Giwangan                | Yogyakarta         | Bandung-Yogyakarta   |
+| 4   | Terminal Pasar Minggu            | Jakarta Selatan    | Jakarta-Bandung      |
+------------------------------------------------------------------------------
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA HALTE ===
+1. Lihat Daftar Halte
+2. Tambah Halte
+3. Ubah Halte
+4. Hapus Halte
+5. Kembali
+Pilih [1-5]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.

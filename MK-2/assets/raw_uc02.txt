@@ -1,0 +1,67 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: === KELOLA RUTE ===
+1. Lihat Daftar Rute
+2. Tambah Rute
+3. Ubah Rute
+4. Hapus Rute
+5. Kembali
+Pilih [1-5]: === TAMBAH RUTE ===
+Asal        : Tujuan      : Jarak (km)  : Tarif dasar : 
+Rute berhasil ditambahkan.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA RUTE ===
+1. Lihat Daftar Rute
+2. Tambah Rute
+3. Ubah Rute
+4. Hapus Rute
+5. Kembali
+Pilih [1-5]: -----------------------------------------------------------------------
+| ID  | Asal            | Tujuan          |  JarakKm |   TarifDasar |
+-----------------------------------------------------------------------
+| 1   | Jakarta         | Bandung         |      150 |    Rp 50.000 |
+| 2   | Bandung         | Yogyakarta      |      350 |    Rp 90.000 |
+| 3   | Jakarta         | Semarang        |      420 |   Rp 110.000 |
+| 4   | Malang          | Surabaya        |      250 |    Rp 75.000 |
+-----------------------------------------------------------------------
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA RUTE ===
+1. Lihat Daftar Rute
+2. Tambah Rute
+3. Ubah Rute
+4. Hapus Rute
+5. Kembali
+Pilih [1-5]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.

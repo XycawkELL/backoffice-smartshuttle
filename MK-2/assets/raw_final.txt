@@ -1,0 +1,72 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE PENUMPANG
+==========================================
+--- MODE PENUMPANG ---
+1. Lihat Rute & Jadwal
+2. Cari Jadwal
+3. Pesan Tiket
+4. Lihat Riwayat Tiket
+5. Ubah Tiket
+6. Batalkan Tiket
+7. Kembali ke Menu Utama
+Pilih [1-7]: === PESAN TIKET ===
+--------------------------------------------------------------------------------------
+| ID  | Bus              | Rute                   | Berangkat | Tiba      |      Harga |  Kursi |
+--------------------------------------------------------------------------------------
+| 1   | Bus A            | Jakarta-Bandung        | 07:00     | 10:30     |  Rp 55.000 |     40 |
+| 2   | Bus B            | Bandung-Yogyakarta     | 08:30     | 15:00     |  Rp 95.000 |     33 |
+| 3   | Bus C            | Jakarta-Semarang       | 19:00     | 03:00     | Rp 115.000 |     30 |
+--------------------------------------------------------------------------------------
+
+ID Jadwal yang dipesan: Jumlah kursi (tersedia 40): Nama Penumpang: 
+Total bayar: Rp 165.000
+Uang bayar (Rp): 
+Pemesanan berhasil! Kode tiket: TKT-20261130215512-5E504E
+Kembalian: Rp 35.000
+Sisa kursi: 37
+Tiket PDF berhasil dicetak.
+
+Tekan Enter untuk melanjutkan...
+==========================================
+   SMARTSHUTTLE - MODE PENUMPANG
+==========================================
+--- MODE PENUMPANG ---
+1. Lihat Rute & Jadwal
+2. Cari Jadwal
+3. Pesan Tiket
+4. Lihat Riwayat Tiket
+5. Ubah Tiket
+6. Batalkan Tiket
+7. Kembali ke Menu Utama
+Pilih [1-7]: === RIWAYAT TIKET ===
+Nama penumpang (kosongkan untuk semua): ------------------------------------------------------------------------------------------
+[2] [30/11/2026 21:55] TKT-20261130215512-5E504E | Fathan Ubah | Jakarta->Bandung | Bus A | 3 kursi | Rp 165.000
+------------------------------------------------------------------------------------------
+TOTAL : Rp 165.000
+
+Tekan Enter untuk melanjutkan...
+==========================================
+   SMARTSHUTTLE - MODE PENUMPANG
+==========================================
+--- MODE PENUMPANG ---
+1. Lihat Rute & Jadwal
+2. Cari Jadwal
+3. Pesan Tiket
+4. Lihat Riwayat Tiket
+5. Ubah Tiket
+6. Batalkan Tiket
+7. Kembali ke Menu Utama
+Pilih [1-7]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.

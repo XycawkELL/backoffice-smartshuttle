@@ -1,0 +1,39 @@
+﻿Database : database/smarttransport.db (SQLite)
+Lokasi   : folder proyek / database/
+
+TABEL Buses
+Id   NamaBus              NoPlat                Kursi
+-----------------------------------------------------
+1    Bus A                B 1234 ABC               40
+2    Bus B                B 5678 DEF               35
+3    Bus C                B 9012 GHI               30
+
+TABEL Rutes
+Id   Asal             Tujuan            JarakKm        Tarif
+------------------------------------------------------------
+1    Jakarta          Bandung               150       50.000
+2    Bandung          Yogyakarta            350       90.000
+3    Jakarta          Semarang              420      110.000
+4    Malang           Surabaya              250       75.000
+
+TABEL Haltes
+Id   NamaHalte                      Lokasi             RuteId
+-------------------------------------------------------------
+1    Terminal Kampung Rambutan      Jakarta Timur           1
+2    Terminal Leuwi Panjang         Bandung                 1
+3    Terminal Giwangan              Yogyakarta              2
+4    Terminal Pasar Minggu          Jakarta Selatan         1
+
+TABEL Jadwals
+Id    BusId RuteId Berangkat    Tiba              Harga    Kursi
+----------------------------------------------------------------
+1         1      1 07:00        10:30            55.000       40
+2         2      2 08:30        15:00            95.000       33
+3         3      3 19:00        03:00           115.000       30
+4         1      1 06:00        09:30            60.000       40
+
+TABEL Tikets
+Id   JadwalId KodeTiket                  Penumpang         Kursi        Total Tanggal
+-------------------------------------------------------------------------------------
+1         2 TKT-20261130215511-956599  Sari                  2      190.000 30/11/2026 21:55
+

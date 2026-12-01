@@ -1,0 +1,76 @@
+==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: === KELOLA JADWAL ===
+1. Lihat Daftar Jadwal
+2. Tambah Jadwal
+3. Ubah Jadwal
+4. Hapus Jadwal
+5. Kembali
+Pilih [1-5]: === TAMBAH JADWAL ===
+Daftar Bus:
+  1. Bus A (40 kursi)
+  2. Bus B (35 kursi)
+  3. Bus C (30 kursi)
+ID Bus  : Daftar Rute:
+  1. Jakarta - Bandung
+  2. Bandung - Yogyakarta
+  3. Jakarta - Semarang
+  4. Malang - Surabaya
+ID Rute : Jam Berangkat (HH:mm) : Jam Tiba (HH:mm)      : Harga Tiket           : Kursi Tersedia [40] : 
+Jadwal berhasil ditambahkan.
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA JADWAL ===
+1. Lihat Daftar Jadwal
+2. Tambah Jadwal
+3. Ubah Jadwal
+4. Hapus Jadwal
+5. Kembali
+Pilih [1-5]: --------------------------------------------------------------------------------------
+| ID  | Bus              | Rute                   | Berangkat | Tiba      |      Harga |  Kursi |
+--------------------------------------------------------------------------------------
+| 1   | Bus A            | Jakarta-Bandung        | 07:00     | 10:30     |  Rp 55.000 |     37 |
+| 2   | Bus B            | Bandung-Yogyakarta     | 08:30     | 15:00     |  Rp 95.000 |     33 |
+| 3   | Bus C            | Jakarta-Semarang       | 19:00     | 03:00     | Rp 115.000 |     30 |
+| 4   | Bus A            | Jakarta-Bandung        | 06:00     | 09:30     |  Rp 60.000 |     40 |
+--------------------------------------------------------------------------------------
+
+Tekan Enter untuk melanjutkan...
+=== KELOLA JADWAL ===
+1. Lihat Daftar Jadwal
+2. Tambah Jadwal
+3. Ubah Jadwal
+4. Hapus Jadwal
+5. Kembali
+Pilih [1-5]: ==========================================
+   SMARTSHUTTLE - MODE ADMIN
+==========================================
+--- MODE ADMIN ---
+1. Kelola Bus / Armada
+2. Kelola Rute
+3. Kelola Halte
+4. Kelola Jadwal
+5. Lihat Rekap Omzet
+6. Kembali ke Menu Utama
+Pilih [1-6]: ==========================================
+      SMARTSHUTTLE - CLI
+==========================================
+1. Mode Admin
+2. Mode Penumpang
+3. Keluar
+Pilih [1-3]: 
+Terima kasih telah menggunakan SmartShuttle.
