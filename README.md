@@ -4,8 +4,7 @@
 
 **Siswa XI PPLG 5 • Web, Desktop & Mobile Developer**
 
-Kami suka membangun aplikasi yang rapi, fungsional, dan bisa dipakai beneran.  
-Fokus saat ini: project **SmartShuttle** dan pengembangan aplikasi web, desktop, dan mobile.
+Kami fokus mengembangkan project **SmartShuttle** — sistem transportasi bus dalam bentuk CLI, Web Backoffice, dan Android.
 
 [![GitHub](https://img.shields.io/badge/GitHub-XycawkELL-181717?style=for-the-badge&logo=github)](https://github.com/XycawkELL)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fakselll11@gmail.com)
@@ -16,9 +15,8 @@ Fokus saat ini: project **SmartShuttle** dan pengembangan aplikasi web, desktop,
 
 ## Tentang Kami
 
-- 🔭 Lagi ngerjain: **SmartShuttle** — sistem transportasi bus dalam bentuk CLI, Web Backoffice, dan Android.
-- 🌱 Lagi belajar: **Laravel, Android Development, dan Backend API**.
-- 🛠️ Tech yang sering dipakai: PHP, C#, Kotlin, JavaScript, MySQL, SQLite.
+- 🔭 Fokus utama: **backoffice-smartshuttle** (repo gabungan MK2, MK3, MK4).
+- 🛠️ Tech yang dipakai: C#, .NET, PHP Native, Kotlin, JavaScript, HTML, CSS, MySQL, SQLite.
 - 🎯 Target: bikin project yang clean, terdokumentasi, dan mudah dipakai.
 
 ## Tech Stack
@@ -28,7 +26,6 @@ Fokus saat ini: project **SmartShuttle** dan pengembangan aplikasi web, desktop,
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -40,13 +37,11 @@ Fokus saat ini: project **SmartShuttle** dan pengembangan aplikasi web, desktop,
 
 </div>
 
-## Featured Projects
+## Project Utama
 
 | Project | Deskripsi | Tech |
 |---|---|---|
 | [**backoffice-smartshuttle**](https://github.com/XycawkELL/backoffice-smartshuttle) | Monorepo gabungan SmartShuttle: CLI admin/pemesanan, web backoffice, dan aplikasi Android. | C#, .NET, PHP Native, MySQL, Kotlin, JS |
-| [**psas-pbtgm-kel5-smartshuttle**](https://github.com/XycawkELL/psas-pbtgm-kel5-smartshuttle) | Aplikasi CLI Smart Transportation dengan SQLite dan cetak tiket PDF. | C#, SQLite, QuestPDF |
-| [**Laravel_XI-PPLG-5_06**](https://github.com/XycawkELL/Laravel_XI-PPLG-5_06) | Project pembelajaran Laravel kelas XI PPLG 5. | Laravel, Blade, PHP |
 
 ## GitHub Stats
 
@@ -59,12 +54,7 @@ Fokus saat ini: project **SmartShuttle** dan pengembangan aplikasi web, desktop,
 
 ---
 
-## Penjelasan README Lama (backoffice-smartshuttle)
-
-<details>
-<summary><b>Klik untuk lihat isi penjelasan README lama</b></summary>
-
-<br>
+## Penjelasan Project Repo (backoffice-smartshuttle)
 
 # backoffice-SmartShuttle
 
@@ -209,13 +199,3 @@ README asli tiap modul tetap disimpan sebagai referensi jobsheet masing-masing:
 - `MK-3\PANDUAN-XAMPP.md` — panduan lengkap database, admin, Midtrans, dan SMTP.
 
 Tautan repo lama yang masih tertulis di dokumen tersebut adalah sumber asal tiap modul. **Tautan repository gabungan yang berlaku adalah** https://github.com/XycawkELL/backoffice-smartshuttle.git.
-
-</details>
-
----
-
-<div align="center">
-
-*“Build. Learn. Improve.”*
-
-</div>
