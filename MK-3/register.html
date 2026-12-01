@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Halaman pendaftaran akun SmartShuttle. Buat akun untuk memesan tiket bus dan melacak perjalanan.">
+  <meta name="theme-color" content="#1264E8">
+  <title>Daftar | SmartShuttle</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css?v=password-toggle-fix-2">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body class="login-page">
+  <a class="login-skip" href="#register-access">Langsung ke formulir daftar</a>
+
+  <main class="login-layout">
+    <!-- Panel kiri: Visual -->
+    <section class="login-visual" aria-labelledby="register-hero-title">
+      <span class="login-visual__glow login-visual__glow--one" aria-hidden="true"></span>
+      <span class="login-visual__glow login-visual__glow--two" aria-hidden="true"></span>
+
+      <div class="login-visual__top">
+        <a class="login-brand" href="index.html" aria-label="SmartShuttle, kembali ke beranda">
+          <span class="login-brand__mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
+              <circle cx="7" cy="18" r="2"></circle>
+              <path d="M9 18h5"></path>
+              <circle cx="16" cy="18" r="2"></circle>
+            </svg>
+          </span>
+          <span class="login-brand__text">Smart<span>Shuttle</span></span>
+        </a>
+        <span class="login-visual__tag">Daftar Gratis</span>
+      </div>
+
+      <div class="login-visual__content">
+        <span class="login-eyebrow">
+          <span class="login-eyebrow__dot" aria-hidden="true"></span>
+          Bergabung bersama ribuan penumpang
+        </span>
+        <h1 class="login-visual__title" id="register-hero-title">Mulai Perjalananmu Hari Ini</h1>
+        <p class="login-visual__description">Daftar dan nikmati kemudahan pesan tiket bus antarkota, lacak perjalanan real-time, dan dapatkan informasi jadwal terlengkap.</p>
+
+        <ul class="login-benefits" aria-label="Keuntungan daftar di SmartShuttle">
+          <li class="login-benefit">
+            <span class="login-benefit__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z"></path>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </span>
+            <span class="login-benefit__text"><strong>Simpan Riwayat</strong><span>Semua tiket & perjalanan tersimpan otomatis.</span></span>
+          </li>
+          <li class="login-benefit">
+            <span class="login-benefit__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z"></path>
+                <line x1="6" y1="1" x2="6" y2="4"></line>
+                <line x1="10" y1="1" x2="10" y2="4"></line>
+                <line x1="14" y1="1" x2="14" y2="4"></line>
+              </svg>
+            </span>
+            <span class="login-benefit__text"><strong>Notifikasi Real-time</strong><span>Update jadwal & keberangkatan instan.</span></span>
+          </li>
+          <li class="login-benefit">
+            <span class="login-benefit__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+            </span>
+            <span class="login-benefit__text"><strong>Lacak Perjalanan</strong><span>Pantau posisi bus secara real-time.</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <figure class="login-scene">
+        <img src="assets/login-journey.svg" alt="Ilustrasi bus antarkota SmartShuttle melintasi jalan pegunungan" width="1200" height="780">
+        <figcaption class="login-scene__caption">
+          <span class="login-scene__status" aria-hidden="true"></span>
+          <span>Daftar akun & nikmati kemudahan perjalanan</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Panel kanan: Form Daftar -->
+    <section class="login-access" id="register-access" tabindex="-1" aria-labelledby="register-title">
+      <div class="login-access__inner">
+        <a class="login-back" href="login.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="m12 5-7 7 7 7"></path>
+          </svg>
+          <span>Kembali ke masuk</span>
+        </a>
+
+        <div class="login-card">
+          <header class="login-card__header">
+            <div class="login-card__brand">
+              <span class="login-card__mark">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
+                  <circle cx="7" cy="18" r="2"></circle>
+                  <path d="M9 18h5"></path>
+                  <circle cx="16" cy="18" r="2"></circle>
+                </svg>
+              </span>
+              <span>SmartShuttle</span>
+            </div>
+            
+            <h2 class="login-card__title" id="register-title">Buat Akun Baru</h2>
+            <p class="login-card__description">Isi formulir di bawah untuk bergabung dan mulai memesan tiket bus dengan mudah.</p>
+          </header>
+
+          <div class="login-alert" id="register-alert" role="status" aria-live="polite" tabindex="-1" hidden>
+            <svg class="login-alert__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 8v5"></path>
+              <path d="M12 16h.01"></path>
+            </svg>
+            <span id="register-alert-text"></span>
+          </div>
+
+          <form class="login-form" id="register-form" action="register.html" method="post" novalidate>
+
+            <!-- Nama Lengkap -->
+            <div class="login-field">
+              <label class="login-label" for="register-name">Nama Lengkap</label>
+              <div class="login-input-wrap">
+                <svg class="login-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <input class="login-input" id="register-name" name="name" type="text" placeholder="Masukkan nama lengkap" autocomplete="name" autocapitalize="words" spellcheck="false" aria-describedby="register-name-error" required>
+              </div>
+              <p class="login-field__error" id="register-name-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Email -->
+            <div class="login-field">
+              <label class="login-label" for="register-email">Alamat Email</label>
+              <div class="login-input-wrap">
+                <svg class="login-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+                  <path d="m4 7 8 6 8-6"></path>
+                </svg>
+                <input class="login-input" id="register-email" name="email" type="email" placeholder="Masukkan alamat email" autocomplete="email" autocapitalize="none" spellcheck="false" aria-describedby="register-email-error" required>
+              </div>
+              <p class="login-field__error" id="register-email-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Nomor Telepon -->
+            <div class="login-field">
+              <label class="login-label" for="register-phone">Nomor Telepon</label>
+              <div class="login-input-wrap">
+                <svg class="login-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.49 5.49l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+                <input class="login-input" id="register-phone" name="phone" type="tel" placeholder="Contoh: 08123456789" autocomplete="tel" aria-describedby="register-phone-error" required>
+              </div>
+              <p class="login-field__error" id="register-phone-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Password -->
+            <div class="login-field">
+              <label class="login-label" for="register-password">Password</label>
+              <div class="login-input-wrap">
+                <svg class="login-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="10" width="16" height="11" rx="3"></rect>
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+                  <path d="M12 14v3"></path>
+                </svg>
+                <input class="login-input login-input--password" id="register-password" name="password" type="password" placeholder="Minimal 8 karakter" autocomplete="new-password" aria-describedby="register-password-error register-password-hint" required>
+                <button class="login-password-toggle" id="register-password-toggle" type="button" aria-label="Tampilkan password" aria-pressed="false" aria-controls="register-password">
+                  <svg class="login-eye login-eye--show" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <svg class="login-eye login-eye--hide" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m3 3 18 18"></path>
+                    <path d="M10.6 6.2A10.8 10.8 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-2.3 3"></path>
+                    <path d="M6.6 6.7C3.6 8.5 2 12 2 12s3.5 6 10 6a11 11 0 0 0 4.1-.8"></path>
+                    <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+                  </svg>
+                </button>
+              </div>
+              <p class="register-password-hint" id="register-password-hint">Gunakan minimal 8 karakter dengan kombinasi huruf dan angka.</p>
+              <p class="login-field__error" id="register-password-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Konfirmasi Password -->
+            <div class="login-field">
+              <label class="login-label" for="register-confirm">Konfirmasi Password</label>
+              <div class="login-input-wrap">
+                <svg class="login-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+                <input class="login-input login-input--password" id="register-confirm" name="confirm" type="password" placeholder="Ulangi password" autocomplete="new-password" aria-describedby="register-confirm-error" required>
+                <button class="login-password-toggle" id="register-confirm-toggle" type="button" aria-label="Tampilkan konfirmasi password" aria-pressed="false" aria-controls="register-confirm">
+                  <svg class="login-eye login-eye--show" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <svg class="login-eye login-eye--hide" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m3 3 18 18"></path>
+                    <path d="M10.6 6.2A10.8 10.8 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-2.3 3"></path>
+                    <path d="M6.6 6.7C3.6 8.5 2 12 2 12s3.5 6 10 6a11 11 0 0 0 4.1-.8"></path>
+                    <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+                  </svg>
+                </button>
+              </div>
+              <p class="login-field__error" id="register-confirm-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Syarat & Ketentuan -->
+            <div class="login-options register-terms">
+              <label class="login-checkbox" for="register-agree">
+                <input id="register-agree" name="agree" type="checkbox" aria-describedby="register-agree-error" required>
+                <span>Saya setuju dengan <button class="login-link register-terms-link" type="button">Syarat & Ketentuan</button> SmartShuttle</span>
+              </label>
+            </div>
+            <p class="login-field__error" id="register-agree-error" role="alert" hidden></p>
+
+            <!-- Tombol Daftar -->
+            <button class="login-submit" id="register-submit" type="submit">
+              <span class="login-submit__spinner" aria-hidden="true"></span>
+              <span id="register-submit-text">Buat Akun</span>
+              <svg class="login-submit__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="login-divider"><span>atau</span></div>
+
+          <p class="login-register">Sudah punya akun? <a class="login-link" href="login.html">Masuk sekarang</a></p>
+
+          <p class="login-security-info">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <span>Data Anda aman. Password dienkripsi dengan bcrypt sebelum disimpan di database.</span>
+          </p>
+        </div>
+
+        <p class="login-access__footnote">Layanan resmi pemesanan tiket bus antarkota SmartShuttle.</p>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="login-noscript">Aktifkan JavaScript untuk menggunakan formulir pendaftaran SmartShuttle ini.</p>
+  </noscript>
+  <script src="js/register.js" defer></script>
+</body>
+</html>

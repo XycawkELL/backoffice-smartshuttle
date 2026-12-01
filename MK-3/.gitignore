@@ -1,0 +1,5 @@
+/vendor/
+/.env
+/api/.env
+/api/midtrans-config.local.php
+/api/smtp-config.local.php

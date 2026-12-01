@@ -1,0 +1,168 @@
+/* =============================================
+   register.css — tambahan untuk form daftar
+   Semua style dasar diwarisi dari login.css
+   ============================================= */
+
+/* Hint teks di bawah field password */
+.register-password-hint {
+  margin-top: 5px;
+  color: #7A8CA3;
+  font-size: 0.69rem;
+  line-height: 1.5;
+}
+
+/* Baris syarat & ketentuan */
+.register-terms {
+  justify-content: flex-start;
+  margin-top: 18px;
+}
+
+.register-terms .login-checkbox span {
+  line-height: 1.5;
+}
+
+/* Link syarat di dalam checkbox — reset style button */
+.register-terms-link {
+  display: inline;
+  padding: 0;
+  color: var(--login-primary);
+  background: transparent;
+  border: 0;
+  font-size: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(18, 100, 232, 0.3);
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color 160ms var(--login-ease), text-decoration-color 160ms var(--login-ease);
+}
+
+.register-terms-link:hover {
+  color: var(--login-primary-dark);
+  text-decoration-color: currentColor;
+}
+
+/* Error checkbox agree — sedikit margin atas */
+#register-agree-error {
+  margin-top: 4px;
+}
+
+/* Strength bar password (opsional, aktif via JS) */
+.register-strength {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+.register-strength__bars {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+}
+
+.register-strength__bar {
+  height: 4px;
+  flex: 1;
+  background: var(--login-border);
+  border-radius: 99px;
+  transition: background-color 240ms var(--login-ease);
+}
+
+.register-strength__bar.is-weak   { background: #EF4444; }
+.register-strength__bar.is-fair   { background: #F59E0B; }
+.register-strength__bar.is-good   { background: #3B82F6; }
+.register-strength__bar.is-strong { background: #10B981; }
+
+.register-strength__label {
+  color: var(--login-muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  min-width: 44px;
+  text-align: right;
+  transition: color 240ms var(--login-ease);
+}
+
+.register-strength__label.is-weak   { color: #EF4444; }
+.register-strength__label.is-fair   { color: #F59E0B; }
+.register-strength__label.is-good   { color: #3B82F6; }
+.register-strength__label.is-strong { color: #10B981; }
+
+/* Sukses daftar — overlay ringan */
+.register-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 32px 20px;
+  text-align: center;
+  animation: loginRise 420ms var(--login-ease) both;
+}
+
+.register-success__icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  color: #10B981;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 50%;
+  border: 2px solid rgba(16, 185, 129, 0.2);
+}
+
+.register-success__icon svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.register-success__title {
+  color: var(--login-navy);
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+.register-success__description {
+  color: var(--login-muted);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  max-width: 32ch;
+}
+
+.register-success__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 28px;
+  margin-top: 6px;
+  color: var(--login-white);
+  background: var(--login-primary);
+  border: 1px solid var(--login-primary);
+  border-radius: 13px;
+  box-shadow: 0 10px 24px rgba(18, 100, 232, 0.24);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 170ms var(--login-ease), transform 170ms var(--login-ease);
+}
+
+.register-success__cta:hover {
+  background: var(--login-primary-dark);
+  transform: translateY(-1px);
+}
+
+.register-success__cta svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

@@ -1,0 +1,9 @@
+{
+    "name": "akmall18/bus",
+    "description": "SmartShuttle bus booking application",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "^6.10"
+    }
+}

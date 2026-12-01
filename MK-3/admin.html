@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel admin SmartShuttle untuk ringkasan akun dan daftar pengguna.">
+  <meta name="theme-color" content="#1264E8">
+  <title>Admin | SmartShuttle</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css?v=admin-panel-10">
+  <script src="js/data.js?v=admin-data-12" defer></script>
+  <script src="js/admin.js?v=admin-panel-10" defer></script>
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a class="admin-brand" href="admin.html" aria-label="SmartShuttle, panel admin">
+      <span class="admin-brand__mark" aria-hidden="true">S</span>
+      <span>SmartShuttle <small>ADMIN</small></span>
+    </a>
+    <div class="admin-header__actions">
+      <span class="admin-identity" id="admin-identity">Memverifikasi sesi...</span>
+      <a class="admin-button admin-button--light" href="index.html">Tampilan User</a>
+      <button class="admin-button admin-button--outline" id="admin-logout" type="button">Keluar</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-welcome" aria-labelledby="admin-title">
+      <div>
+        <p class="admin-eyebrow">Area khusus administrator</p>
+        <h1 id="admin-title">Dashboard Admin</h1>
+        <p>Kelola akun, pesanan, jadwal, dan laporan SmartShuttle.</p>
+      </div>
+      <button class="admin-button admin-button--primary" id="admin-refresh" type="button">Muat ulang</button>
+    </section>
+
+    <p class="admin-message" id="admin-message" role="status" aria-live="polite" hidden></p>
+
+    <nav class="admin-tabs" aria-label="Menu admin">
+      <button class="admin-tab is-active" type="button" data-admin-view="overview">Ringkasan</button>
+      <button class="admin-tab" type="button" data-admin-view="users">Kelola akun</button>
+      <button class="admin-tab" type="button" data-admin-view="bookings">Pesanan</button>
+      <button class="admin-tab" type="button" data-admin-view="schedules">Rute &amp; jadwal</button>
+      <button class="admin-tab" type="button" data-admin-view="reports">Laporan</button>
+      <button class="admin-tab" type="button" data-admin-view="audit">Aktivitas admin</button>
+    </nav>
+
+    <div id="admin-view-overview" data-admin-panel>
+    <section class="admin-stats" aria-label="Statistik pengguna">
+      <article class="admin-stat">
+        <span>Total akun</span>
+        <strong id="admin-total">â€”</strong>
+      </article>
+      <article class="admin-stat">
+        <span>Akun user</span>
+        <strong id="admin-members">â€”</strong>
+      </article>
+      <article class="admin-stat">
+        <span>Administrator</span>
+        <strong id="admin-admins">â€”</strong>
+      </article>
+      <article class="admin-stat">
+        <span>Akun terhapus</span>
+        <strong id="admin-deleted">â€”</strong>
+      </article>
+    </section>
+
+    <section class="admin-panel" aria-labelledby="admin-users-title">
+      <div class="admin-panel__heading">
+        <div>
+          <h2 id="admin-users-title">Pengguna terdaftar</h2>
+          <p id="admin-users-caption">Menampilkan akun terbaru.</p>
+        </div>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th scope="col">Nama</th>
+              <th scope="col">Email</th>
+              <th scope="col">Peran</th>
+              <th scope="col">Tanggal daftar</th>
+              <th scope="col">Login terakhir</th>
+            </tr>
+          </thead>
+          <tbody id="admin-users">
+            <tr><td class="admin-table__empty" colspan="5">Memuat daftar akun...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="admin-note">Daftar menampilkan maksimal 100 akun terbaru. Admin tidak dapat menurunkan, menonaktifkan, atau menghapus akun sendiri maupun administrator aktif terakhir. Saat akun dihapus, pesanan milik akun itu ikut dihapus; akun bisa dipulihkan admin, tetapi pesanan lama tidak dipulihkan otomatis.</p>
+    </section>
+    </div>
+
+    <section class="admin-panel admin-data-panel" id="admin-view-users" data-admin-panel hidden>
+      <div class="admin-panel__heading admin-panel__heading--actions">
+        <div><h2>Kelola akun</h2><p>Cari akun, tambah akun, ubah role, nonaktifkan, hapus, atau pulihkan akun.</p></div>
+        <input class="admin-search" id="admin-user-search" type="search" placeholder="Cari nama atau email">
+      </div>
+      <form class="admin-create-form" id="admin-create-user-form">
+        <div class="admin-create-form__grid">
+          <label>Nama<input class="admin-control" name="name" required minlength="2" placeholder="Nama lengkap"></label>
+          <label>Email<input class="admin-control" name="email" type="email" required placeholder="email@example.com"></label>
+          <label>Telepon<input class="admin-control" name="phone" required placeholder="08xxxxxxxxxx"></label>
+          <label>Password<input class="admin-control" name="password" type="password" required minlength="8" placeholder="Minimal 8 karakter"></label>
+          <label>Peran
+            <select class="admin-control" name="role">
+              <option value="user">User</option>
+              <option value="admin">Admin</option>
+            </select>
+          </label>
+          <label class="admin-checkbox admin-create-form__active"><input type="checkbox" name="is_active" checked> Aktif</label>
+        </div>
+        <div class="admin-create-form__actions">
+          <button class="admin-button admin-button--primary" type="submit">Tambah Akun</button>
+          <span class="admin-create-form__note">Akun baru bisa langsung digunakan untuk login.</span>
+        </div>
+      </form>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Nama</th><th>Email</th><th>Peran</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody id="admin-user-management"><tr><td class="admin-table__empty" colspan="5">Memuat akun...</td></tr></tbody>
+        </table>
+      </div>
+      <div class="admin-panel__heading">
+        <h2>Akun terhapus</h2>
+        <p>Akun yang dihapus bisa dipulihkan atau dihapus permanen oleh admin. Pesanan milik akun yang dihapus tidak dipulihkan otomatis.</p>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Nama</th><th>Email</th><th>Peran</th><th>Dihapus pada</th><th>Aksi</th></tr></thead>
+          <tbody id="admin-deleted-user-management"><tr><td class="admin-table__empty" colspan="5">Memuat akun terhapus...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-panel admin-data-panel" id="admin-view-bookings" data-admin-panel hidden>
+      <div class="admin-panel__heading admin-panel__heading--actions">
+        <div><h2>Pesanan dan perjalanan</h2><p>Ubah status perjalanan tanpa mengubah status pembayaran.</p></div>
+        <input class="admin-search" id="admin-booking-search" type="search" placeholder="Cari kode, penumpang, email">
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Kode / akun</th><th>Rute</th><th>Tanggal</th><th>Total</th><th>Perjalanan</th><th>Pembayaran</th><th>Aksi</th></tr></thead>
+          <tbody id="admin-booking-management"><tr><td class="admin-table__empty" colspan="7">Memuat pesanan...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+
+
+    <section class="admin-panel admin-data-panel" id="admin-view-reports" data-admin-panel hidden>
+      <div class="admin-panel__heading admin-panel__heading--actions">
+        <div><h2>Laporan</h2><p>Ringkasan seluruh pesanan yang tersimpan di database.</p></div>
+        <a class="admin-button admin-button--primary" href="api/admin/manage.php?view=export">Ekspor CSV pesanan</a>
+      </div>
+      <div class="admin-stats admin-report-stats">
+        <article class="admin-stat"><span>Total pesanan</span><strong id="report-total">â€”</strong></article>
+        <article class="admin-stat"><span>Terjadwal</span><strong id="report-scheduled">â€”</strong></article>
+        <article class="admin-stat"><span>Berlangsung</span><strong id="report-progress">â€”</strong></article>
+        <article class="admin-stat"><span>Selesai</span><strong id="report-completed">â€”</strong></article>
+        <article class="admin-stat"><span>Dibatalkan</span><strong id="report-cancelled">â€”</strong></article>
+        <article class="admin-stat"><span>Nilai pesanan non-batal</span><strong id="report-gross">â€”</strong></article>
+        <article class="admin-stat"><span>Akun aktif</span><strong id="report-active-users">â€”</strong></article>
+        <article class="admin-stat"><span>Akun terhapus</span><strong id="report-deleted-users">â€”</strong></article>
+        <article class="admin-stat"><span>Total akun</span><strong id="report-total-users">â€”</strong></article>
+      </div>
+    </section>
+
+    <section class="admin-panel admin-data-panel" id="admin-view-audit" data-admin-panel hidden>
+      <div class="admin-panel__heading"><h2>Aktivitas admin</h2><p>Riwayat perubahan akun, pesanan, rute, dan jadwal.</p></div>
+      <div class="admin-table-wrap"><table class="admin-table">
+        <thead><tr><th>Waktu</th><th>Admin</th><th>Aksi</th><th>Data</th><th>Rincian</th></tr></thead>
+        <tbody id="admin-audit-log"><tr><td class="admin-table__empty" colspan="5">Memuat aktivitas...</td></tr></tbody>
+      </table></div>
+    </section>
+  </main>
+</body>
+</html>
+
