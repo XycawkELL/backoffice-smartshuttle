@@ -197,5 +197,3 @@ README asli tiap modul tetap disimpan sebagai referensi jobsheet masing-masing:
 - `MK-2\README.md` — use case, arsitektur OOP, dan struktur database SQLite.
 - `MK-3\README.md` — identitas anggota, fitur, dan instalasi XAMPP.
 - `MK-3\PANDUAN-XAMPP.md` — panduan lengkap database, admin, Midtrans, dan SMTP.
-
-Tautan repo lama yang masih tertulis di dokumen tersebut adalah sumber asal tiap modul. **Tautan repository gabungan yang berlaku adalah** https://github.com/XycawkELL/backoffice-smartshuttle.git.
