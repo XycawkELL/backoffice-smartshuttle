@@ -1,17 +1,11 @@
 # backoffice-SmartShuttle
 
-Repository gabungan **PSAS SmartShuttle** untuk tiga mata kuliah: **MK2**, **MK3**, dan **MK4**.
+Repository gabungan **PSAS SmartShuttle** untuk tiga mata Pelajaran: **MK2**, **MK3**, dan **MK4**.
 
 - **Tema kelas:** Smart Transportation
 - **Kelas:** XI PPLG 5
 - **Kelompok:** 5
 - **Tautan repository GitHub:** https://github.com/XycawkELL/backoffice-smartshuttle.git
-
-> Repository ini adalah satu Git repo yang berisi seluruh source code ketiga modul.
-> Folder asli `github gabungan MK\MK-2`, `MK-3`, dan `MK-4` sengaja dibiarkan utuh;
-> salinan yang sudah dibersihkan ada di sini.
-
----
 
 ## Identitas Anggota dan Pembagian Peran
 
@@ -143,21 +137,6 @@ cd MK-4
 ```
 
 Detail lengkap ada di `MK-4\README.md`.
-
----
-
-## Informasi Tambahan Sesuai Jobsheet
-
-### Aturan repository
-
-- Seluruh **source code** ketiga modul disimpan di sini.
-- **Tidak disimpan:** `vendor/`, `node_modules/`, `.env`, file hasil build (`bin/`, `obj/`, `build/`, `.gradle/`), `local.properties`, serta konfigurasi lokal yang berisi kunci/rahasia.
-- Setiap commit memakai pesan yang jelas dan deskriptif, misalnya:
-  - `chore: init struktur monorepo backoffice-smartshuttle`
-  - `feat(mk2): tambah aplikasi konsol SmartShuttle .NET 8`
-  - `feat(mk3): tambah backoffice web PHP dan MySQL`
-  - `feat(mk4): tambah project Android SmartShuttle Bus`
-  - `docs: tambah README identitas anggota dan panduan instalasi`
 
 ### Dokumen modul
 
