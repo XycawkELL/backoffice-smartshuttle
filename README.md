@@ -207,8 +207,8 @@ Tautan repo lama yang masih tertulis di dokumen tersebut adalah sumber asal tiap
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,50:111C33,100:0B1220&height=90&section=footer" width="100%" alt="Footer" />
-
-<p><em>Build. Learn. Improve.</em><br/><strong>Kelompok 5 &middot; XI PPLG 5</strong></p>
+<sub><em>Build. Learn. Improve.</em></sub><br/>
+<strong>Kelompok 5 &middot; XI PPLG 5</strong><br/>
+<a href="https://github.com/XycawkELL/backoffice-smartshuttle">backoffice-smartshuttle</a> &middot; <a href="mailto:fakselll11@gmail.com">Email</a>
 
 </div>
