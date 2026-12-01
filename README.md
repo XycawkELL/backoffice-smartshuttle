@@ -1,60 +1,109 @@
 <div align="center">
 
-# Kelompok Lima 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F09819,100:FF512F&height=230&section=header&text=Hai%2C%20Kelompok%20Lima%20%F0%9F%91%8B&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Siswa%20XI%20PPLG%205%20%E2%80%A2%20Web%2C%20Desktop%20%26%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" alt="Header" />
 
-**Siswa XI PPLG 5 • Web, Desktop & Mobile Developer**
+<br/>
 
-Kami fokus mengembangkan project **SmartShuttle** — sistem transportasi bus dalam bentuk CLI, Web Backoffice, dan Android.
+<a href="https://github.com/XycawkELL"><img src="https://img.shields.io/badge/GitHub-XycawkELL-1f1f1f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:fakselll11@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Fokus-SmartShuttle-FF512F?style=for-the-badge" alt="Fokus SmartShuttle" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-XycawkELL-181717?style=for-the-badge&logo=github)](https://github.com/XycawkELL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fakselll11@gmail.com)
+<br/><br/>
 
-</div>
-
----
-
-## Tentang Kami
-
-- 🔭 Fokus utama: **backoffice-smartshuttle** (repo gabungan MK2, MK3, MK4).
-- 🛠️ Tech yang dipakai: C#, .NET, PHP Native, Kotlin, JavaScript, HTML, CSS, MySQL, SQLite.
-- 🎯 Target: bikin project yang clean, terdokumentasi, dan mudah dipakai.
-
-## Tech Stack
-
-<div align="center">
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## Project Utama
-
-| Project | Deskripsi | Tech |
-|---|---|---|
-| [**backoffice-smartshuttle**](https://github.com/XycawkELL/backoffice-smartshuttle) | Monorepo gabungan SmartShuttle: CLI admin/pemesanan, web backoffice, dan aplikasi Android. | C#, .NET, PHP Native, MySQL, Kotlin, JS |
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=XycawkELL&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XycawkELL&layout=compact&theme=tokyonight&hide_border=true" />
+<b>Kelompok 5 • XI PPLG 5 • Smart Transportation</b><br/>
+Kami fokus mengembangkan project <b>SmartShuttle</b> — sistem transportasi bus dalam bentuk CLI, Web Backoffice, dan Android.
 
 </div>
 
 ---
 
-## Penjelasan Project Repo (backoffice-smartshuttle)
+## 👥 Tentang Kami
+
+> Membangun aplikasi yang rapi, fungsional, terdokumentasi, dan bisa dipakai beneran.
+
+| | |
+|---|---|
+| 🎯 **Fokus Utama** | Pengembangan repo [**backoffice-smartshuttle**](https://github.com/XycawkELL/backoffice-smartshuttle) |
+| 🚌 **Project** | SmartShuttle — MK2 (CLI), MK3 (Web Backoffice), MK4 (Android) |
+| 🏫 **Kelas** | XI PPLG 5 — Kelompok 5 |
+| 📌 **Prinsip Kerja** | Clean code, dokumentasi jelas, dan fitur yang siap dipakai |
+
+---
+
+## 🧰 Tech Stack
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### 🖥️ Desktop / CLI
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/QuestPDF-PDF_Report-2C5364?style=flat-square" alt="QuestPDF" />
+</p>
+
+</td>
+<td valign="top" width="33%">
+
+### 🌐 Web Backoffice
+<p>
+  <img src="https://img.shields.io/badge/PHP_Native-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+</td>
+<td valign="top" width="33%">
+
+### 📱 Mobile / Tools
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Project Utama
+
+<div align="center">
+
+<a href="https://github.com/XycawkELL/backoffice-smartshuttle">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=XycawkELL&repo=backoffice-smartshuttle&theme=radical&hide_border=true&description_lines_count=2" alt="backoffice-smartshuttle" />
+</a>
+
+</div>
+
+<br/>
+
+| Modul | Platform | Teknologi Utama | Fungsi Utama |
+|:---:|---|---|---|
+| **MK-2** | CLI Desktop | C#, .NET 8, SQLite, QuestPDF | Kelola armada, rute, halte, jadwal, pemesanan tiket, dan cetak PDF |
+| **MK-3** | Web Backoffice | PHP Native, MySQL, HTML, CSS, JS | Dashboard admin, autentikasi, kelola akun & jadwal, laporan, pembayaran |
+| **MK-4** | Android Mobile | Kotlin, Android SDK, Gradle | Aplikasi mobile SmartShuttle Bus |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=XycawkELL&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XycawkELL&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+</div>
+
+---
+
+## 📘 Penjelasan Project Repo (backoffice-smartshuttle)
 
 # backoffice-SmartShuttle
 
@@ -197,6 +246,10 @@ README asli tiap modul tetap disimpan sebagai referensi jobsheet masing-masing:
 - `MK-2\README.md` — use case, arsitektur OOP, dan struktur database SQLite.
 - `MK-3\README.md` — identitas anggota, fitur, dan instalasi XAMPP.
 - `MK-3\PANDUAN-XAMPP.md` — panduan lengkap database, admin, Midtrans, dan SMTP.
+
+Tautan repo lama yang masih tertulis di dokumen tersebut adalah sumber asal tiap modul. **Tautan repository gabungan yang berlaku adalah** https://github.com/XycawkELL/backoffice-smartshuttle.git.
+
+---
 
 <div align="center">
 
